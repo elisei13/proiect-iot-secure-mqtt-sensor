@@ -1,0 +1,34 @@
+# Credențiale și secrete firmware
+firmware/include/secrets.h
+**/secrets.h
+
+# Certificate SSL/TLS și chei private
+*.crt
+*.key
+*.pem
+*.csr
+*.srl
+server/certs/*
+!server/certs/.gitkeep
+
+# Fișiere de autentificare Mosquitto
+passwd
+password_file
+server/config/passwd
+
+# Fișiere generate la compilare (PlatformIO / Arduino)
+.pio/
+.vscode/
+*.bin
+*.elf
+
+# Date logate / Python
+*.csv
+*.log
+__pycache__/
+venv/
+.env
+
+# Sistem de operare
+.DS_Store
+Thumbs.db
